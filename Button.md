@@ -1,5 +1,6 @@
 > BUTTON component
 
+# Exemple
 ``` c#
 <FTTButton Size="4" Label="Button"></FTTButton>
 ```
