@@ -1,0 +1,9 @@
+> When clicking on any of the buttons below, a notification will open overlaying the page content
+
+## ShowToastParameters
+**Message:** Message that will be displayed when loading the Toast component
+**ToastEnum:** Notification type. The accepted notification types are:
+* Info
+* Success
+* Warning
+* Error
