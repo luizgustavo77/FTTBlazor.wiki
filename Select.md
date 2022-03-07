@@ -1,4 +1,4 @@
-## Select Enum
+# Select Enum
 > Select with ENUM
 
 ## FTTSelectEnums attributes
@@ -18,3 +18,57 @@
 **Label:** Label text
 
 **IsReadOnly:** Boolean value that makes the element not mutable (the user can not edit it)
+
+# Select String Array
+> Select Array element using string object.
+
+## FTTSelectEnums attributes
+
+**OnItemSelected:** Allows calling a method when switching items
+
+**BorderRight:** Adds a border on the right
+
+**bind-Value:** Binds a value to a variable that can be used in the "OnItemSelected" call
+
+**Data:** Defines the name of the variable that will assemble the DDL (Data Definition Language)
+
+**Size:** Sets the element size
+
+**Required:** Boolean attribute that specifies that the field must be filled out before submitting the form
+
+**Label:** Label text
+
+**IsReadOnly:** Boolean value that makes the element not mutable (the user can not edit it)
+
+# Select Endpoint
+> Select with Endpoint
+
+## FTTSelectEnumsattributes
+
+**OnItemSelected:** Allows calling a method when switching items
+
+BorderRight:** Adds a border on the right
+
+**T:** Entity that will assemble the DDL (Data Definition Language)
+
+**Size:** Sets the element size
+
+**DataSourceEndpoint:** Endpoint to make a GET request
+
+**Required:** Boolean attribute that specifies that the field must be filled out before submitting the form
+
+**DataSourceDescField:** Defines the name of the bariable that will show in the DDL
+
+**bind-DataId:** Binds the id veriable to the component
+
+**bind-DataDesc:** Binds the descriptions variable to the component
+
+**Label:** Label text
+
+**Data:** Defines the name of the variable that will assemble the DDL (Data Definition Language)
+
+**IsReadOnly:** Boolean value that makes the element not mutable (the user can not edit it)
+
+**TokenProvider:** Adds a JWT to the request
+
+**Filter:** Specifies a filter to return those elements for which the expression is true
