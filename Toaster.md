@@ -2,11 +2,10 @@
 
 ## ShowToastParameters
 
-**Message:** Message that will be displayed when loading the Toast component
+* **Message:** Message that will be displayed when loading the Toast component
 
-**ToastEnum:** Notification type. The accepted notification types are:
-
-* Info
-* Success
-* Warning
-* Error
+* **ToastEnum:** Notification type. The accepted notification types are:
+   * Info
+   * Success
+   * Warning
+   * Error
