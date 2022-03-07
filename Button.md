@@ -1,4 +1,8 @@
->
+> BUTTON component
+
+``` c#
+<FTTButton Size="4" Label="Button"></FTTButton>
+```
 
 ## FTTButton attributes
 
