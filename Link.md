@@ -1,4 +1,17 @@
-> 
+> LINK component
+
+## Example
+
+``` c#
+<FTTLink BorderRight="true" Size="4" T="FTTBlazor.Common.PokeAPI.PokemonDTO" Icon="visibility"
+             Title="Pokemon link" LabelLink="@pokemon.Name">
+        <Body>
+            <FTTBlazor.Models.LinkPage Item="pokemon"></FTTBlazor.Models.LinkPage>
+        </Body>
+        <Footer>
+        </Footer>
+</FTTLink>
+```
 
 ## FTTLink attributes
 
