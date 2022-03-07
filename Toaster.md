@@ -1,5 +1,12 @@
 > When clicking on any of the buttons below, a notification will open overlaying the page content
 
+## Example
+``` c#
+<button class="ftt-blazor-button" @onclick="@(() => toastService.ShowToast("INFO message", FTTToastEnum.Info))">
+            INFORMATION
+</button>
+```
+
 ## ShowToastParameters
 
 * **Message:** Message that will be displayed when loading the Toast component
