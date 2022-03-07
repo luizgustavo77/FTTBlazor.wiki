@@ -1,6 +1,18 @@
 # Select Enum
 > Select with ENUM
 
+## Example
+``` c#
+<FTTSelectEnums OnItemSelected="@(e => { Console.WriteLine("Selected: " + enumValue.ToString()); })"
+                    BorderRight="true"
+                    @bind-Value="@enumValue"
+                    T="EnumPokemons"
+                    Size="4"
+                    Required="true"
+                    Label="Enum example">
+</FTTSelectEnums>
+```
+
 ## FTTSelectEnums attributes
 
 * **OnItemSelected:** Allows calling a method when switching items
@@ -22,6 +34,18 @@
 # Select String Array
 > Select Array element using string object.
 
+## Example
+``` c#
+<FTTSelectArray OnItemSelected="@(e => { Console.WriteLine("Selecionou: " + stringValue); })"
+                    BorderRight="true"
+                    @bind-Value="@stringValue"
+                    Data="@ListPokemons"
+                    Size="4"
+                    Required="true"
+                    Label="Sstring array example">
+</FTTSelectArray>
+```
+
 ## FTTSelectEnums attributes
 
 * **OnItemSelected:** Allows calling a method when switching items
@@ -42,6 +66,22 @@
 
 # Select Endpoint
 > Select with Endpoint
+
+## Example
+``` c#
+<FTTSelect OnItemSelected="@(e => { Console.WriteLine("Selecionou: ID " + Id + "NAME " + Name); })"
+               BorderRight="true"
+               T="Common.PokeAPI.PokemonDTO"
+               Size="4"
+               DataSourceEndpoint="@endpoint"
+               Required="true"
+               DataSourceDescField="Name"
+               @bind-DataId="@Id"
+               @bind-DataDesc="@Name"
+               Label="String endpoint example"
+               Filter="(x => !string.IsNullOrWhiteSpace(x.Name))">
+</FTTSelect>
+```
 
 ## FTTSelectEnumsattributes
 
