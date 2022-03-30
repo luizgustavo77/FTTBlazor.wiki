@@ -1,6 +1,6 @@
 > Use the series of components described in a simple CRUD application communicating with an API Rest.
 
-## Example
+## ⚙️ Example
 ```c#
 @code {
 #if DEBUG
@@ -25,7 +25,7 @@
 </FTTBlazor.Components.Crud.FTTCrud>
 ```
 
-## FTTEntity
+## 🔨 FTTEntity
 > The interface must implement FTTEntity object
 
 ``` c#
@@ -34,7 +34,7 @@ public class PokemonDTO : FTTEntity
 }
 ```
 
-## Paggin on the server
+## 🔧 Paggin on the server
 > Apply the QueryString to capture the variables below
 
 - pagesize: Number of itens to show
@@ -48,7 +48,7 @@ public IEnumerable<PokemonDTO> Get([FromQuery] int pagesize = 50, [FromQuery] in
 }
 ```
 
-## FTTCrud attributes
+## 📖 FTTCrud attributes
 
 * ModalContent: Modal content
 
