@@ -1,7 +1,7 @@
-# Select Enum
+# 🟣 Select Enum
 > Select with ENUM
 
-## Example
+## ⚙️ Example
 ``` c#
 <FTTSelectEnums OnItemSelected="@(e => { Console.WriteLine("Selected: " + enumValue.ToString()); })"
                     BorderRight="true"
@@ -13,7 +13,7 @@
 </FTTSelectEnums>
 ```
 
-## FTTSelectEnums attributes
+## 📖 FTTSelectEnums attributes
 
 * **OnItemSelected:** Allows calling a method when switching items
 
@@ -31,10 +31,10 @@
 
 * **IsReadOnly:** Boolean value that makes the element not mutable (the user can not edit it)
 
-# Select String Array
+# 🟣 Select String Array
 > Select Array element using string object.
 
-## Example
+## ⚙️ Example
 ``` c#
 <FTTSelectArray OnItemSelected="@(e => { Console.WriteLine("Selecionou: " + stringValue); })"
                     BorderRight="true"
@@ -46,7 +46,7 @@
 </FTTSelectArray>
 ```
 
-## FTTSelectEnums attributes
+## 📖 FTTSelectEnums attributes
 
 * **OnItemSelected:** Allows calling a method when switching items
 
@@ -64,10 +64,10 @@
 
 * **IsReadOnly:** Boolean value that makes the element not mutable (the user can not edit it)
 
-# Select Endpoint
+# 🟣 Select Endpoint
 > Select with Endpoint
 
-## Example
+## ⚙️ Example
 ``` c#
 <FTTSelect OnItemSelected="@(e => { Console.WriteLine("Selecionou: ID " + Id + "NAME " + Name); })"
                BorderRight="true"
@@ -83,7 +83,7 @@
 </FTTSelect>
 ```
 
-## FTTSelectEnumsattributes
+## 📖 FTTSelectEnums attributes
 
 * **OnItemSelected:** Allows calling a method when switching items
 
