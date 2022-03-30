@@ -1,6 +1,6 @@
 > LINK component
 
-## Example
+## ⚙️ Example
 
 ``` c#
 <FTTLink BorderRight="true" Size="4" T="FTTBlazor.Common.PokeAPI.PokemonDTO" Icon="visibility"
@@ -13,7 +13,7 @@
 </FTTLink>
 ```
 
-## FTTLink attributes
+## 📖 FTTLink attributes
 
 * Body: Add modal content
 
