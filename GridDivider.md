@@ -1,6 +1,6 @@
 > Divide model
 
-## Example
+## ⚙️ Example
 ``` C#
 <FTTGridDivider Iscollapsible="true" FTTFields="true" IsCollapsed="true" Title="Divider" AddButtonIsVisible="true">
         <FTTInput BorderRight="true" Size="4" Label="Input" @bind-Value="Texto"></FTTInput>
@@ -9,7 +9,7 @@
 </FTTGridDivider>
 ```
 
-## FTTGridDivider attributes
+## 📖 FTTGridDivider attributes
 
 * AddButtonIsVisible: Enable button to add an item (customizable callback event)
 
