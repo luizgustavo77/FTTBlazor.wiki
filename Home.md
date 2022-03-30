@@ -1,4 +1,4 @@
-## About
+## 💻 About
 Our project aims to present Microsoft's solution for SPA and PWA applications called Blazor
 In Addition, we have the proposal to speed up development in .NET environments by uniting the components developed by us using MaterialDesign as the main style sheet with the REST architecture pattern
 
@@ -25,11 +25,11 @@ builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.
 @using FTTBlazor
 ```
 
-## Undergraduate thesis advisor
+## 💼 Undergraduate thesis advisor
 
 Prof. Doutor Eduardo Savino Gomes
 
-## Project developers
+## 🙋🏻 Project developers
 
 * Responsible for Angular.js development, 082170016
 
