@@ -2,7 +2,7 @@
 Our project aims to present Microsoft's solution for SPA and PWA applications called Blazor
 In Addition, we have the proposal to speed up development in .NET environments by uniting the components developed by us using MaterialDesign as the main style sheet with the REST architecture pattern
 
-# 🧩 **Install**
+## 🧩 **Install**
 > Below is described the necessary steps to install the components
 - nupkg
 ``` cmd
