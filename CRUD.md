@@ -34,7 +34,7 @@ public class PokemonDTO : FTTEntity
 }
 ```
 
-# Paggin on the server
+## Paggin on the server
 > Apply the QueryString to capture the variables below
 
 - pagesize: Number of itens to show
