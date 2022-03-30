@@ -34,9 +34,12 @@ public class PokemonDTO : FTTEntity
 }
 ```
 
-# Paggin on the serverÇ Apply the QueryString to capture the variables below
-   - pagesize: Number of itens to show
-   - currentpage: Current page
+# Paggin on the server
+> Apply the QueryString to capture the variables below
+
+- pagesize: Number of itens to show
+- currentpage: Current page
+
 ``` c#
 [HttpGet]
 public IEnumerable<PokemonDTO> Get([FromQuery] int pagesize = 50, [FromQuery] int currentpage = 0)
