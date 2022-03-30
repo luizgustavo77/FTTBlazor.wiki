@@ -3,6 +3,8 @@
 ## Example
 
 ``` c#
+<button type="button" class="ftt-blazor-button" @onclick="@(e => { dialogIsOpen = true; })">OPEN DIALOG</button>
+
 <FTTDialog @bind-IsOpen="@dialogIsOpen">
     <FTTDialogTitle>
         DialogTitle region
@@ -21,3 +23,8 @@
 ## Dialog attribute
 
 * bind-IsOpen: Is bool
+``` c#
+@code{
+    bool dialogIsOpen { get; set; } = false;
+}
+```
