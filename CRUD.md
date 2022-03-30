@@ -2,11 +2,47 @@
 
 ## Example
 ```c#
+@code {
+#if DEBUG
+    string endpoint = "https://localhost:44306/Pokemon";
+#else
+    string endpoint = "https://localhost:44306/Pokemon";
+#endif
+
+    public List<FTTBlazor.FTTGridColumn> cols = new List<FTTBlazor.FTTGridColumn>();
+
+    protected override async Task OnParametersSetAsync()
+    {
+        cols.Add(new FTTBlazor.FTTGridColumn() { FieldName = "Id", FieldDescription = "Id" });
+        cols.Add(new FTTBlazor.FTTGridColumn() { FieldName = "Name", FieldDescription = "Nome" });
+    }
+}
+
 <FTTBlazor.Components.Crud.FTTCrud Interface="Common.PokeAPI.PokemonDTO" Columns="cols" Endpoint="@endpoint" Title="Pokemons">
             <ModalContent>
                 <FTTInput Label="Nome" @bind-Value="@context.Name" Size="12"></FTTInput>
             </ModalContent>
 </FTTBlazor.Components.Crud.FTTCrud>
+```
+
+## FTTEntity
+> The interface must implement FTTEntity object
+
+``` c#
+public class PokemonDTO : FTTEntity
+{
+}
+```
+
+# Paggin on the serverÇ Apply the QueryString to capture the variables below
+   - pagesize: Number of itens to show
+   - currentpage: Current page
+``` c#
+[HttpGet]
+public IEnumerable<PokemonDTO> Get([FromQuery] int pagesize = 50, [FromQuery] int currentpage = 0)
+{
+   return new PokemonService(_dbContext).GetAll(pagesize, currentpage);
+}
 ```
 
 ## FTTCrud attributes
