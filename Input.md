@@ -1,12 +1,12 @@
-# Input (string)
+# 🟣 Input (string)
 > INPUT component
 
-## Example
+## ⚙️ Example
 ``` c#
 <FTTInput BorderRight="true" Size="4" Label="Input" @bind-Value="Texto"></FTTInput>
 ```
 
-## FTTInput attributes
+## 📖 FTTInput attributes
 
 * IsReadOnly: Boolean value that makes the element not mutable (the user can not edit it)
 
@@ -36,15 +36,15 @@
 
 * CssClass: Add a set of styles to the component
 
-# Input (int)
+# 🟣 Input (int)
 >
 
-## Example
+## ⚙️ Example
 ``` c#
 <FTTNumber BorderRight="true" Size="4" Label="Input" @bind-Value="Number"></FTTNumber>
 ```
 
-## FTTNumber attributes
+## 📖 FTTNumber attributes
 
 * IsReadOnly: Boolean value that makes the element not mutable (the user can not edit it)
 
@@ -72,15 +72,15 @@
 
 * CssClass: Add a set of styles to the component
 
-# Input Calendar (DateTime)
+# 🟣 Input Calendar (DateTime)
 > INPUT component
 
-## Example
+## ⚙️ Example
 ``` c#
 <FTTCalendar BorderRight="true" Size="4" Label="Check" @bind-Value="date"></FTTCalendar>
 ```
 
-## FTTCalendar attributes
+## 📖 FTTCalendar attributes
 
 * IsReadOnly: Boolean value that makes the element not mutable (the user can not edit it)
 
@@ -98,15 +98,15 @@
 
 * Pattern: Validation pattern for input content
 
-# Input Checkbox (bool)
+# 🟣 Input Checkbox (bool)
 > INPUT component
 
-## Example
+## ⚙️ Example
 ``` c#
 <FTTCheckbox BorderRight="true" Size="4" Label="Check" @bind-Value="check"></FTTCheckbox>
 ```
 
-## FTTCheckbox attributes
+## 📖 FTTCheckbox attributes
 
 * IsReadOnly: Boolean value that makes the element not mutable (the user can not edit it)
 
