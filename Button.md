@@ -1,11 +1,11 @@
 > BUTTON component
 
-## Example
+## ⚙️ Example
 ``` c#
 <FTTButton Size="4" Label="Button"></FTTButton>
 ```
 
-## FTTButton attributes
+## 📖 FTTButton attributes
 
 * IsReadOnly: Disable the component
 
