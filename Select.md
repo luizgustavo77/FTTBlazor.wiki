@@ -6,7 +6,7 @@
 <FTTSelectEnums OnItemSelected="@(e => { Console.WriteLine("Selected: " + enumValue.ToString()); })"
                     BorderRight="true"
                     @bind-Value="@enumValue"
-                    T="EnumPokemons"
+                    T="EnumAlunos"
                     Size="4"
                     Required="true"
                     Label="Enum example">
@@ -39,7 +39,7 @@
 <FTTSelectArray OnItemSelected="@(e => { Console.WriteLine("Selecionou: " + stringValue); })"
                     BorderRight="true"
                     @bind-Value="@stringValue"
-                    Data="@ListPokemons"
+                    Data="@ListAlunos"
                     Size="4"
                     Required="true"
                     Label="Sstring array example">
@@ -71,7 +71,7 @@
 ``` c#
 <FTTSelect OnItemSelected="@(e => { Console.WriteLine("Selecionou: ID " + Id + "NAME " + Name); })"
                BorderRight="true"
-               T="Common.PokeAPI.PokemonDTO"
+               T="Common.AlunoAPI.AlunoDTO"
                Size="4"
                DataSourceEndpoint="@endpoint"
                Required="true"
