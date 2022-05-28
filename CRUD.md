@@ -4,9 +4,9 @@
 ```c#
 @code {
 #if DEBUG
-    string endpoint = "https://localhost:44306/Pokemon";
+    string endpoint = "https://localhost:44306/Aluno";
 #else
-    string endpoint = "https://localhost:44306/Pokemon";
+    string endpoint = "https://localhost:44306/Aluno";
 #endif
 
     public List<FTTBlazor.FTTGridColumn> cols = new List<FTTBlazor.FTTGridColumn>();
@@ -18,7 +18,7 @@
     }
 }
 
-<FTTBlazor.Components.Crud.FTTCrud Interface="Common.PokeAPI.PokemonDTO" Columns="cols" Endpoint="@endpoint" Title="Pokemons">
+<FTTBlazor.Components.Crud.FTTCrud Interface="Common.AlunoAPI.AlunoDTO" Columns="cols" Endpoint="@endpoint" Title="Aluno">
             <ModalContent>
                 <FTTInput Label="Nome" @bind-Value="@context.Name" Size="12"></FTTInput>
             </ModalContent>
@@ -29,7 +29,7 @@
 > The interface must implement FTTEntity object
 
 ``` c#
-public class PokemonDTO : FTTEntity
+public class AlunoDTO : FTTEntity
 {
 }
 ```
@@ -42,9 +42,9 @@ public class PokemonDTO : FTTEntity
 
 ``` c#
 [HttpGet]
-public IEnumerable<PokemonDTO> Get([FromQuery] int pagesize = 50, [FromQuery] int currentpage = 0)
+public IEnumerable<AlunoDTO> Get([FromQuery] int pagesize = 50, [FromQuery] int currentpage = 0)
 {
-   return new PokemonService(_dbContext).GetAll(pagesize, currentpage);
+   return new AlunoService(_dbContext).GetAll(pagesize, currentpage);
 }
 ```
 
