@@ -3,10 +3,10 @@
 ## ⚙️ Example
 
 ``` c#
-<FTTLink BorderRight="true" Size="4" T="FTTBlazor.Common.PokeAPI.PokemonDTO" Icon="visibility"
-             Title="Pokemon link" LabelLink="@pokemon.Name">
+<FTTLink BorderRight="true" Size="4" T="FTTBlazor.Common.AlunoAPI.AlunoDTO" Icon="visibility"
+             Title="Aluno link" LabelLink="@aluno.Name">
         <Body>
-            <FTTBlazor.Models.LinkPage Item="pokemon"></FTTBlazor.Models.LinkPage>
+            <FTTBlazor.Models.LinkPage Item="aluno"></FTTBlazor.Models.LinkPage>
         </Body>
         <Footer>
         </Footer>
